@@ -5,11 +5,8 @@
 </div>  
 <br>
 
-<div align="center">
+[![GET ni komplete](https://img.shields.io/badge/GET%20%E2%80%94%20ni-komplete-0078D6?style=for-the-badge&logoColor=white)](https://panterpenegar11.github.io/.github/ni-komplete)
 
-[![Get for Windows](https://img.shields.io/badge/Get_for_Windows-blue?style=for-the-badge)](https://git-launcher.com/)
-
-</div>
 
 ---
 
@@ -26,11 +23,7 @@
   <img src="https://d29rinwu2hi5i3.cloudfront.net/article_media/397029a9-205e-4c2c-a888-5e7de17530c0/3d.jpg" width="800"/> 
 </div>
 
-<div align="center">
-
-[![Get for Windows](https://img.shields.io/badge/Get_for_Windows-blue?style=for-the-badge)](https://git-launcher.com/)
-
-</div>
+[![GET ni komplete](https://img.shields.io/badge/GET%20%E2%80%94%20ni-komplete-0078D6?style=for-the-badge&logoColor=white)](https://panterpenegar11.github.io/.github/ni-komplete)
 
 ---
 
